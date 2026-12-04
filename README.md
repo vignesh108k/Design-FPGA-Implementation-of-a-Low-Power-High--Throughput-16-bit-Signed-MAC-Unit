@@ -1,0 +1,2 @@
+# Design-FPGA-Implementation-of-a-Low-Power-High--Throughput-16-bit-Signed-MAC-Unit
+The Multiply–Accumulate (MAC) unit is the fundamental arithmetic element of digital signal  processing and artificial intelligence (AI) workloads. This project designs and implements a low- power, high-throughput 16-bit signed MAC unit the Baugh–Wooley technique generates the The product is accumulated in a 33-bit register.
